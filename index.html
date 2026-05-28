@@ -1,0 +1,66 @@
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <a class='nav-item' href='#openRadiosFormButton'>Deposit</a>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="notes-store">
+      <!-- Here is where we store the Notes -->
+      
+    <!-- Each card is for storing a particular note -->
+  <div class="card">
+    <h3>Fifty Thousand notes balance</h3>
+    <h4>Notes Availabe</h4>
+    <p id="fiftyK">0</p>
+  </div>
+  <div class="card">
+    <h3>Twenty Thousand notes balance</h3>
+    <h4>Notes Availabe</h4>
+    <p id="twentyK">0</p>
+  </div>
+  <div class="card">
+    <h3>Ten Thousand notes balance</h3>
+    <h4>Notes Availabe</h4>
+    <p id="tenK">0</p>
+  </div>
+  <div class="card">
+    <h3>Five Thousand notes balance</h3>
+    <h4>Notes Availabe</h4>
+    <p id="fiveK">0</p>
+  </div>
+  <div class="card">
+    <h3>Two Thousand notes balance</h3>
+    <h4>Notes Availabe</h4>
+    <p id="twoK">0</p>
+  </div>
+  <div class="card">
+    <h3>One Thousand notes balance</h3>
+    <h4>Notes Availabe</h4>
+    <p id="oneK">0</p>
+  </div>
+</div>
+<button id="openRadiosFormButton">Add Notes</button> <!-- This button should open the radiosForm. -->
+<form id="radiosForm" class="radios-form hide">
+  <!-- This form must be hidden by default and only opened by the openRadiosFormButton -->
+  <input type="radio" name="note" value="50000">50 Thousand<br>
+  <input type="radio" name="note" value="20000">20 Thousand<br>
+  <input type="radio" name="note" value="10000">10 Thousand<br>
+  <input type="radio" name="note" value="5000">5 Thousand<br>
+  <input type="radio" name="note" value="2000">2 Thousand<br>
+  <input type="radio" name="note" value="1000">1 Thousand<br>
+</form>
+  <button id='radioButton' class='hide'>Comfirm</button>
+<input type="number" id="notesInput">
+<button id="submitNoteButton">Submit</button>
+  <script src="script1.js"></script>
+  
+</body>
