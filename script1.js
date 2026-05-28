@@ -64,7 +64,7 @@ let grandBalance = [];
   const update = function (display, index, name) {
   display.textContent = grandBalance[index].name
 };
-        fetch('/get-array', {
+        fetch('https://atm-backend-u5o8.onrender.com/get-array', {
          // method: 'POST',
           //  headers: {'Content-Type': 'application/json'},
          //   body: JSON.stringify(selected * notesCount)
@@ -129,7 +129,7 @@ radioButton.addEventListener('click', function () {
         // updateBalance(notesCount, selected, 0, fiftyK);
         
       
-        fetch('/deposit-50k', {
+        fetch('https://atm-backend-u5o8.onrender.com/deposit-50k', {
           method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify(selected * notesCount)
@@ -149,7 +149,7 @@ radioButton.addEventListener('click', function () {
       else if(selected === 20000) {
          // updateBalance(notesCount, selected, 1, twentyK);
 
-                fetch('/deposit-20k', {
+                fetch('https://atm-backend-u5o8.onrender.com/deposit-20k', {
           method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify(selected * notesCount)
@@ -166,7 +166,7 @@ radioButton.addEventListener('click', function () {
       else if (selected === 10000){
        // updateBalance(notesCount, selected, 2, tenK);
 
-      fetch('/deposit-10k', {
+      fetch('https://atm-backend-u5o8.onrender.com/deposit-10k', {
           method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify(selected * notesCount)
@@ -183,7 +183,7 @@ radioButton.addEventListener('click', function () {
       else if (selected === 5000){
         //updateBalance(notesCount, selected, 3, fiveK);
 
-               fetch('/deposit-5k', {
+               fetch('https://atm-backend-u5o8.onrender.com/deposit-5k', {
           method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify(selected * notesCount)
@@ -202,7 +202,7 @@ radioButton.addEventListener('click', function () {
       else if (selected === 2000){
         //updateBalance(notesCount, selected, 4, twoK);
 
-             fetch('/deposit-2k', {
+             fetch('https://atm-backend-u5o8.onrender.com/deposit-2k', {
           method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify(selected * notesCount)
@@ -219,7 +219,7 @@ radioButton.addEventListener('click', function () {
       else if (selected === 1000){
         //updateBalance(notesCount, selected, 5, oneK);
 
-            fetch('/deposit-1k', {
+            fetch('https://atm-backend-u5o8.onrender.com/deposit-1k', {
           method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify(selected * notesCount)
